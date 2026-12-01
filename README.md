@@ -2,7 +2,7 @@
 
 > A curated list of awesome tools, utils and projects using Playwright
 
-[Playwright](https://github.com/microsoft/playwright) ⭐ 101,347 | 🐛 70 | 🌐 TypeScript | 📅 2026-11-29 is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. Available for Node.js, Python, .NET and Java.
+[Playwright](https://github.com/microsoft/playwright) ⭐ 101,474 | 🐛 81 | 🌐 TypeScript | 📅 2026-12-01 is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. Available for Node.js, Python, .NET and Java.
 
 ## Contents
 
@@ -18,14 +18,14 @@
 
 ## Integrations
 
-* [artillery-engine-playwright](https://github.com/artilleryio/artillery/tree/main/packages/artillery-engine-playwright) ⭐ 9,128 | 🐛 490 | 🌐 TypeScript | 📅 2026-10-20 - Load testing with Playwright.
-* [CodeceptJS](https://github.com/Codeception/CodeceptJS) ⭐ 4,256 | 🐛 187 | 🌐 JavaScript | 📅 2026-11-26 - Supercharged End 2 End Testing Framework for Node.js.
+* [artillery-engine-playwright](https://github.com/artilleryio/artillery/tree/main/packages/artillery-engine-playwright) ⭐ 9,127 | 🐛 490 | 🌐 TypeScript | 📅 2026-10-20 - Load testing with Playwright.
+* [CodeceptJS](https://github.com/Codeception/CodeceptJS) ⭐ 4,256 | 🐛 177 | 🌐 JavaScript | 📅 2026-11-30 - Supercharged End 2 End Testing Framework for Node.js.
 * [Chromium for Serverless platforms](https://github.com/Sparticuz/chromium?tab=readme-ov-file#usage-with-playwright) ⭐ 1,669 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24 - Prebuilt Chromium binaries for Playwright on serverless platforms.
-* [playwright-bdd](https://github.com/vitalets/playwright-bdd) ⭐ 840 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-27 - BDD testing with Playwright runner and CucumberJS.
-* [@axe-core/Playwright](https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/README.md) ⭐ 742 | 🐛 117 | 🌐 JavaScript | 📅 2026-11-24 - Official Axe integration with Playwright.
+* [playwright-bdd](https://github.com/vitalets/playwright-bdd) ⭐ 841 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-27 - BDD testing with Playwright runner and CucumberJS.
+* [@axe-core/Playwright](https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/README.md) ⭐ 743 | 🐛 119 | 🌐 JavaScript | 📅 2026-12-01 - Official Axe integration with Playwright.
 * [Playwright CRX](https://github.com/ruifigueira/playwright-crx) ⭐ 682 | 🐛 24 | 🌐 TypeScript | 📅 2025-09-03 - Playwright codegen as a chrome extension. Available in [Chrome Web Store](https://chromewebstore.google.com/detail/playwright-crx/jambeljnbnfbkcpnoiaedcabbgmnnlcd).
 * [playwright-pytest](https://github.com/microsoft/playwright-pytest/) ⭐ 583 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Official Pytest plugin for using Playwright pages with fixtures.
-* [cucumber-playwright](https://github.com/Tallyb/cucumber-playwright) ⭐ 440 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-25 - A starter repo for writing E2E tests based on Cucumber with Playwright using TypeScript.
+* [cucumber-playwright](https://github.com/Tallyb/cucumber-playwright) ⭐ 440 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-30 - A starter repo for writing E2E tests based on Cucumber with Playwright using TypeScript.
 * [axe-playwright](https://github.com/abhinaba-ghosh/axe-playwright) ⭐ 234 | 🐛 14 | 🌐 TypeScript | 📅 2025-09-12 - Unofficial integration of Axe with Playwright.
 * [@guidepup/Playwright](https://github.com/guidepup/guidepup-playwright) ⭐ 86 | 🐛 4 | 🌐 TypeScript | 📅 2026-10-25 - VoiceOver and NVDA screen reader driver integration for Playwright.
 * [Playwright Angular Schematic](https://github.com/playwright-community/playwright-ng-schematics) ⭐ 21 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-07 - Adds Playwright Test to your Angular project.
@@ -37,11 +37,11 @@
 
 ## Language Support
 
-* [playwright-python](https://github.com/microsoft/playwright-python) ⭐ 15,137 | 🐛 7 | 🌐 Python | 📅 2026-11-27 - Official Playwright port to Python.
-* [playwright-go](https://github.com/playwright-community/playwright-go) ⭐ 3,550 | 🐛 5 | 🌐 Go | 📅 2026-11-05 - Playwright port for Golang.
-* [playwright-dotnet](https://github.com/microsoft/playwright-dotnet) ⭐ 3,033 | 🐛 35 | 🌐 C# | 📅 2026-11-26 - Official Playwright port to .NET.
-* [playwright-java](https://github.com/microsoft/playwright-java) ⭐ 1,574 | 🐛 3 | 🌐 Java | 📅 2026-11-27 - Official Playwright port to Java.
-* [playwright-ruby-client](https://github.com/YusukeIwaki/playwright-ruby-client) ⭐ 513 | 🐛 7 | 🌐 Ruby | 📅 2026-11-22 - Playwright port for Ruby.
+* [playwright-python](https://github.com/microsoft/playwright-python) ⭐ 15,140 | 🐛 4 | 🌐 Python | 📅 2026-11-30 - Official Playwright port to Python.
+* [playwright-go](https://github.com/playwright-community/playwright-go) ⭐ 3,551 | 🐛 5 | 🌐 Go | 📅 2026-11-05 - Playwright port for Golang.
+* [playwright-dotnet](https://github.com/microsoft/playwright-dotnet) ⭐ 3,033 | 🐛 36 | 🌐 C# | 📅 2026-12-01 - Official Playwright port to .NET.
+* [playwright-java](https://github.com/microsoft/playwright-java) ⭐ 1,574 | 🐛 2 | 🌐 Java | 📅 2026-11-30 - Official Playwright port to Java.
+* [playwright-ruby-client](https://github.com/YusukeIwaki/playwright-ruby-client) ⭐ 513 | 🐛 8 | 🌐 Ruby | 📅 2026-11-22 - Playwright port for Ruby.
 * [playwright-php](https://github.com/playwright-php/playwright) ⭐ 263 | 🐛 10 | 🌐 PHP | 📅 2026-11-24 - Playwright port for PHP.
 * [playwright-rust](https://github.com/padamson/playwright-rust) ⭐ 174 | 🐛 5 | 🌐 Rust | 📅 2026-11-28 - Playwright port for Rust.
 * [playwright-perl](https://github.com/teodesian/playwright-perl) ⭐ 23 | 🐛 19 | 🌐 Perl | 📅 2026-11-27 - Playwright port for Perl.
@@ -50,19 +50,19 @@
 ## Utils
 
 * [Libretto](https://github.com/saffron-health/libretto) ⭐ 913 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-15 - Open-source Playwright-based toolkit and CLI for coding agents to inspect pages, capture network traffic, and generate automation scripts.
-* [playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) ⭐ 446 | 🐛 0 | 📅 2026-11-08 - AI Skill to make agents experts at writing, debugging and maintaining Playwright tests.
-* [playwright-skill](https://github.com/testdino-hq/playwright-skill) ⭐ 426 | 🐛 0 | 📅 2026-11-25 - 70+ production-tested Playwright skills for coding agents covering best practices, POM patterns, CI/CD, and migration paths.
+* [playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) ⭐ 447 | 🐛 0 | 📅 2026-11-08 - AI Skill to make agents experts at writing, debugging and maintaining Playwright tests.
+* [playwright-skill](https://github.com/testdino-hq/playwright-skill) ⭐ 428 | 🐛 0 | 📅 2026-11-25 - 70+ production-tested Playwright skills for coding agents covering best practices, POM patterns, CI/CD, and migration paths.
 * [eslint-plugin-playwright](https://github.com/playwright-community/eslint-plugin-playwright) ⭐ 399 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-02 - ESLint plugin for your Playwright testing needs.
 * [Moon](https://github.com/aerokube/moon) ⭐ 282 | 🐛 84 | 🌐 HTML | 📅 2026-11-03 - Tools for executing Playwright tests in parallel in a Kubernetes cluster.
-* [supercov](https://github.com/supercorp-ai/supercov) ⭐ 175 | 🐛 3 | 🌐 Rust | 📅 2026-11-29 - Wraps an existing Playwright test run to report line, branch and MC/DC coverage per test, worker and retry, without config or a custom reporter.
+* [supercov](https://github.com/supercorp-ai/supercov) ⭐ 175 | 🐛 6 | 🌐 Rust | 📅 2026-12-01 - Wraps an existing Playwright test run to report line, branch and MC/DC coverage per test, worker and retry, without config or a custom reporter.
 * [assay](https://github.com/awss1i/assay) ⭐ 109 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - Deterministic QA CLI that uses Playwright to drive every control on a local page and report where the page contradicts itself.
 * [playwright-network-cache](https://github.com/vitalets/playwright-network-cache) ⭐ 103 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-14 - Speed up Playwright tests by caching network requests on the filesystem.
 * [selenosis](https://github.com/alcounit/selenosis) ⭐ 99 | 🐛 0 | 🌐 Go | 📅 2026-11-11 - Stateless Kubernetes-native hub that routes Selenium, Playwright, and MCP sessions to on-demand browser pods via custom resources.
 * [playwright-test-coverage](https://github.com/anishkny/playwright-test-coverage) ⭐ 95 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-20 - Plugin to collect code coverage from running Playwright tests.
-* [BrowserClaw](https://github.com/idan-rubin/browserclaw) ⭐ 83 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - AI browser automation via accessibility snapshots and ref targeting, built on Playwright.
+* [BrowserClaw](https://github.com/idan-rubin/browserclaw) ⭐ 83 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - AI browser automation via accessibility snapshots and ref targeting, built on Playwright.
 * [Heroshot](https://github.com/omachala/heroshot) ⭐ 78 | 🐛 4 | 🌐 TypeScript | 📅 2026-06-28 - Documentation screenshot automation. Visual picker to define screenshots, one command to regenerate them all.
 * [playwright-magic-steps](https://github.com/vitalets/playwright-magic-steps) ⭐ 61 | 🐛 1 | 🌐 TypeScript | 📅 2026-05-12 - Auto-transform JavaScript comments into Playwright steps.
-* [POMWright](https://github.com/DyHex/POMWright) ⭐ 59 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-27 - TypeScript-based Page Object Model framework with automatic nested/chained locator generation.
+* [POMWright](https://github.com/DyHex/POMWright) ⭐ 59 | 🐛 11 | 🌐 TypeScript | 📅 2026-12-01 - TypeScript-based Page Object Model framework with automatic nested/chained locator generation.
 * [playwright-soak-test](https://github.com/denodell/playwright-soak-test) ⭐ 57 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-12 - Catches memory leaks by repeating a user flow in one browser session and tracking DOM node and listener counts.
 * [@bgotink/playwright-coverage](https://github.com/bgotink/playwright-coverage) ⭐ 51 | 🐛 9 | 🌐 TypeScript | 📅 2025-03-10 - Report coverage on Playwright tests using v8 coverage, without requiring any instrumentation.
 * [@global-cache/Playwright](https://github.com/vitalets/global-cache) ⭐ 33 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-02 - A key-value cache for sharing data between parallel workers and test runs.
@@ -82,25 +82,25 @@
 
 ## Scraping & Automation
 
-* [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) ⭐ 34,262 | 🐛 179 | 🌐 Python | 📅 2026-11-29 - Stealth Chromium with source-level fingerprint patches and a Playwright-compatible wrapper for Python and JavaScript.
-* [Browserless](https://github.com/browserless/browserless) ⭐ 13,968 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-27 - Connects Playwright to remote managed browsers over WebSocket, with stealth and CAPTCHA handling.
-* [camofox-browser](https://github.com/jo-inc/camofox-browser) ⭐ 12,558 | 🐛 145 | 🌐 JavaScript | 📅 2026-11-24 - Stealth headless browser server usable as a Playwright-compatible automation backend, with anti-detection built in.
-* [invisible\_playwright](https://github.com/feder-cr/invisible_playwright) ⭐ 2,582 | 🐛 18 | 🌐 Python | 📅 2026-11-29 - Drop-in Playwright replacement using a patched Firefox with source-level fingerprint and anti-detection patches.
-* [Figranium](https://github.com/figranium/figranium) ⭐ 793 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-29 - Build complex browser workflows visually and execute them via API. Dockerized and Playwright-based.
-* [browsers-benchmark](https://github.com/techinz/browsers-benchmark) ⭐ 448 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - Benchmark tool for testing browser automation engines against bot detection systems (Cloudflare, DataDome, reCAPTCHA, Akamai, PerimeterX, Kasada, ...).
+* [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) ⭐ 35,098 | 🐛 178 | 🌐 Python | 📅 2026-11-30 - Stealth Chromium with source-level fingerprint patches and a Playwright-compatible wrapper for Python and JavaScript.
+* [Browserless](https://github.com/browserless/browserless) ⭐ 13,973 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-01 - Connects Playwright to remote managed browsers over WebSocket, with stealth and CAPTCHA handling.
+* [camofox-browser](https://github.com/jo-inc/camofox-browser) ⭐ 12,577 | 🐛 153 | 🌐 JavaScript | 📅 2026-11-24 - Stealth headless browser server usable as a Playwright-compatible automation backend, with anti-detection built in.
+* [invisible\_playwright](https://github.com/feder-cr/invisible_playwright) ⭐ 2,587 | 🐛 18 | 🌐 Python | 📅 2026-12-01 - Drop-in Playwright replacement using a patched Firefox with source-level fingerprint and anti-detection patches.
+* [Figranium](https://github.com/figranium/figranium) ⭐ 793 | 🐛 25 | 🌐 JavaScript | 📅 2026-11-30 - Build complex browser workflows visually and execute them via API. Dockerized and Playwright-based.
+* [browsers-benchmark](https://github.com/techinz/browsers-benchmark) ⭐ 448 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - Benchmark tool for testing browser automation engines against bot detection systems (Cloudflare, DataDome, reCAPTCHA, Akamai, PerimeterX, Kasada, ...).
 * [playwright-captcha](https://github.com/techinz/playwright-captcha) ⭐ 375 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - Automated captcha solving for Playwright, Patchright and Camoufox. Supports Cloudflare Turnstile, reCAPTCHA V2 & V3.
-* [AntiBrow](https://github.com/antibrow/antibrow) ⭐ 19 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-21 - Patched Chromium that returns a standard Playwright BrowserContext over CDP, with fingerprints applied in the C++ layer instead of injected scripts. MIT SDKs for Python and JavaScript, plus an MCP server mode.
+* [AntiBrow](https://github.com/antibrow/antibrow) ⭐ 19 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-21 - Patched Chromium that returns a standard Playwright BrowserContext over CDP, with fingerprints applied in the C++ layer instead of injected scripts. MIT SDKs for Python and JavaScript, plus an MCP server mode.
 * [Browser Use Cloud](https://browser-use.com/playwright) - Managed stealth Chromium for Playwright over `connectOverCDP`, with CAPTCHA solving and residential proxies.
 * [Human Browser](https://humanbrowser.cloud) - Playwright drop-in that runs scripts on managed cloud browsers with residential IPs and device fingerprints, with an A2A + MCP endpoint.
 
 ## AI & Agents
 
-* [Playwright MCP](https://github.com/microsoft/playwright-mcp) ⭐ 40,318 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-27 - Official Model Context Protocol server that gives LLMs browser automation via Playwright accessibility snapshots.
-* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,498 | 🐛 171 | 🌐 TypeScript | 📅 2026-11-30 - End-to-end testing framework using Playwright for browser tests, with natural-language agent steps, locator assertions, and replay of verified actions.
+* [Playwright MCP](https://github.com/microsoft/playwright-mcp) ⭐ 40,374 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-30 - Official Model Context Protocol server that gives LLMs browser automation via Playwright accessibility snapshots.
+* [e2e](https://github.com/e2e-inc/e2e) ⭐ 14,536 | 🐛 145 | 🌐 TypeScript | 📅 2026-12-01 - End-to-end testing framework using Playwright for browser tests, with natural-language agent steps, locator assertions, and replay of verified actions.
 * [Webcmd](https://github.com/agentrhq/webcmd) ⭐ 2,800 | 🐛 53 | 🌐 TypeScript | 📅 2026-10-20 - CLI built on Playwright that learns a site's navigation once and compiles it into deterministic per-site commands for coding agents.
-* [show-your-work](https://github.com/iamumeransari/claude-show-your-work) ⭐ 316 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - Claude Code plugin that plays Playwright test recordings inline in the terminal, with before/after runs side by side.
-* [agentic-playwright](https://github.com/idavidov13/agentic-playwright) ⭐ 312 | 🐛 1 | 🌐 Python | 📅 2026-11-18 - Playwright and TypeScript test scaffold with a rules file, skills and lint gates for coding agents (Claude Code, Codex, Cursor, Copilot), installed with `npm create agentic-playwright`.
-* [DemoForge](https://github.com/DixitRam/Demo-Forge) ⭐ 53 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-16 - Turns a Playwright flow file into a narrated product demo video with auto-zoom on clicks.
+* [show-your-work](https://github.com/iamumeransari/claude-show-your-work) ⭐ 321 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24 - Claude Code plugin that plays Playwright test recordings inline in the terminal, with before/after runs side by side.
+* [agentic-playwright](https://github.com/idavidov13/agentic-playwright) ⭐ 313 | 🐛 1 | 🌐 Python | 📅 2026-11-18 - Playwright and TypeScript test scaffold with a rules file, skills and lint gates for coding agents (Claude Code, Codex, Cursor, Copilot), installed with `npm create agentic-playwright`.
+* [DemoForge](https://github.com/DixitRam/Demo-Forge) ⭐ 54 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-16 - Turns a Playwright flow file into a narrated product demo video with auto-zoom on clicks.
 * [Cutaway](https://github.com/half144/cutaway) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-29 - Coding agents record polished demo videos of web flows from a JSON script, with a zooming camera, a human-paced cursor and motion blur.
 * [Playwright Agent CLI](https://playwright.dev/agent-cli/introduction) - Official command-line interface for browser automation designed for coding agents, with token-efficient commands and installable skills.
 
@@ -108,15 +108,15 @@
 
 * [monocart-reporter](https://github.com/cenfun/monocart-reporter) ⭐ 328 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-28 - A Playwright test reporter, shows suites/cases/steps in html grid.
 * [allure-playwright](https://github.com/allure-framework/allure-js/tree/master/packages/allure-playwright) ⭐ 283 | 🐛 34 | 🌐 TypeScript | 📅 2026-11-27 - Allure integration with Playwright Test framework.
-* [testomatio-reporter](https://github.com/testomatio/reporter) ⭐ 154 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-27 - Runs and sends test executions to the TCMS testomatio, Jira / Linear / Azure DevOps task management.
+* [testomatio-reporter](https://github.com/testomatio/reporter) ⭐ 154 | 🐛 12 | 🌐 JavaScript | 📅 2026-12-01 - Runs and sends test executions to the TCMS testomatio, Jira / Linear / Azure DevOps task management.
 * [playwright-slack-report](https://github.com/ryanrosello-og/playwright-slack-report) ⭐ 151 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-21 - Publish your Playwright test results to your favorite Slack channel(s).
 * [playwright-ctrf-json-reporter](https://github.com/ctrf-io/playwright-ctrf-json-reporter) ⭐ 108 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-27 - A Playwright JSON test results reporter that follows the CTRF schema.
-* [qase](https://github.com/qase-tms/qase-javascript/tree/main/qase-playwright) ⭐ 60 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-04 - Playwright Qase Reporter, send test executions to [qase](https://qase.io).
+* [qase](https://github.com/qase-tms/qase-javascript/tree/main/qase-playwright) ⭐ 60 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Playwright Qase Reporter, send test executions to [qase](https://qase.io).
+* [Piwi](https://github.com/PiwiTests/platform) ⭐ 55 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-30 - Self-hosted Playwright dashboard with live run streaming, cross-project analytics, locator healing, flaky tracking, MCP server, and optional AI-assisted diagnosis.
 * [playwright-xray](https://github.com/inluxc/playwright-xray) ⭐ 54 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-02 - Playwright Xray Reporter, send test executions to Jira / Xray.
-* [Piwi](https://github.com/PiwiTests/platform) ⭐ 53 | 🐛 42 | 🌐 TypeScript | 📅 2026-11-29 - Self-hosted Playwright dashboard with live run streaming, cross-project analytics, locator healing, flaky tracking, MCP server, and optional AI-assisted diagnosis.
-* [kinora](https://github.com/Kinora-dev/kinora) ⭐ 41 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29 - Self-hostable dashboard for Playwright reports across projects and over time: pass rate, trends, per-test flaky/fail rate, and an embedded trace viewer that opens failures inline.
+* [kinora](https://github.com/Kinora-dev/kinora) ⭐ 41 | 🐛 9 | 🌐 TypeScript | 📅 2026-12-01 - Self-hostable dashboard for Playwright reports across projects and over time: pass rate, trends, per-test flaky/fail rate, and an embedded trace viewer that opens failures inline.
 * [echoed](https://github.com/mrasu/echoed) ⭐ 38 | 🐛 1 | 🌐 TypeScript | 📅 2025-03-09 - Makes tests observable by visualizing OpenTelemetry data in HTML.
-* [playwright-opentelemetry](https://github.com/endformdev/playwright-opentelemetry) ⭐ 31 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-28 - OpenTelemetry reporter for Playwright with trace propagation, OTLP export, and a viewer pairing screenshots with backend spans.
+* [playwright-opentelemetry](https://github.com/endformdev/playwright-opentelemetry) ⭐ 31 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - OpenTelemetry reporter for Playwright with trace propagation, OTLP export, and a viewer pairing screenshots with backend spans.
 * [playwright-timeline-reporter](https://github.com/vitalets/playwright-timeline-reporter) ⭐ 31 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-08 - An interactive timeline reporter to optimize your test run performance and worker utilization.
 * [playwright-tesults-reporter](https://github.com/tesults/playwright-tesults-reporter) ⭐ 3 | 🐛 1 | 🌐 JavaScript | 📅 2026-09-23 - A library for uploading test results to Tesults from Playwright.
 * [Checkly](https://www.checklyhq.com/docs/detect/testing/playwright-reporter/) - Uploads Playwright test results, screenshots, videos and traces to the Checkly platform for monitoring and debugging across global regions.
@@ -126,10 +126,10 @@
 
 ## Showcases
 
-* [VS Code](https://github.com/microsoft/vscode) ⭐ 195,866 | 🐛 21,944 | 🌐 TypeScript | 📅 2026-11-30 - Playwright is used to run cross-browser tests on their web builds.
-* [TypeScript](https://github.com/microsoft/TypeScript) ⭐ 111,945 | 🐛 5,326 | 🌐 Go | 📅 2026-11-30 - Playwright is used to test TypeScript.js across browsers.
-* [xterm.js](https://github.com/xtermjs/xterm.js) ⭐ 21,392 | 🐛 351 | 🌐 TypeScript | 📅 2026-11-27 - Playwright is used to run cross-browser integration tests.
-* [Elastic APM JS agent](https://github.com/elastic/apm-agent-rum-js) ⭐ 302 | 🐛 205 | 🌐 JavaScript | 📅 2026-11-26 - Playwright is used to run benchmark tests across browsers.
+* [VS Code](https://github.com/microsoft/vscode) ⭐ 195,943 | 🐛 21,945 | 🌐 TypeScript | 📅 2026-12-01 - Playwright is used to run cross-browser tests on their web builds.
+* [TypeScript](https://github.com/microsoft/TypeScript) ⭐ 111,955 | 🐛 5,292 | 🌐 Go | 📅 2026-12-01 - Playwright is used to test TypeScript.js across browsers.
+* [xterm.js](https://github.com/xtermjs/xterm.js) ⭐ 21,395 | 🐛 351 | 🌐 TypeScript | 📅 2026-11-27 - Playwright is used to run cross-browser integration tests.
+* [Elastic APM JS agent](https://github.com/elastic/apm-agent-rum-js) ⭐ 302 | 🐛 207 | 🌐 JavaScript | 📅 2026-12-01 - Playwright is used to run benchmark tests across browsers.
 * [playwright-examples](https://github.com/microsoft/playwright-examples) ⚠️ Archived - Various testing scenarios with Playwright.
 
 ## Guides
@@ -147,4 +147,4 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/mxs
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
